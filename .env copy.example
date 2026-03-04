@@ -1,0 +1,17 @@
+REDSHIFT_AUTH_MODE=iam
+REDSHIFT_HOST=your-redshift-host.us-east-1.redshift.amazonaws.com
+REDSHIFT_PORT=5439
+REDSHIFT_DATABASE=your_database
+REDSHIFT_USER=your_user
+REDSHIFT_PASSWORD=your_password
+REDSHIFT_REGION=us-east-1
+REDSHIFT_CLUSTER_IDENTIFIER=your_cluster_identifier
+AWS_PROFILE=default
+
+# Use one of:
+# 1) GOOGLE_SERVICE_ACCOUNT_FILE for local runs
+# 2) GOOGLE_SERVICE_ACCOUNT_JSON for cloud secret-injected JSON
+GOOGLE_SERVICE_ACCOUNT_FILE=/absolute/path/to/service-account.json
+GOOGLE_SERVICE_ACCOUNT_JSON=
+GOOGLE_SHEET_ID=your_google_sheet_id
+GOOGLE_WORKSHEET_NAME=Sheet1
